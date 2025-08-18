@@ -1,0 +1,54 @@
+# Ignore files and directories for better Docker build performance
+
+# Maven
+target/
+!target/*.jar
+*.original
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Documentation
+*.md
+README*
+docs/
+
+# Test files
+src/test/
+
+# Development files
+.env
+.env.local
+.env.development
+
+# Maven wrapper (we copy it explicitly in Dockerfile)
+# .mvn/
+# mvnw
+# mvnw.cmd
+
+# Spring Boot
+spring-boot-devtools.properties
+
+# Other
+node_modules/
+npm-debug.log*
